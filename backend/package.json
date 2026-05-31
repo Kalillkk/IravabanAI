@@ -1,0 +1,25 @@
+{
+  "name": "armenian-legal-ai",
+  "version": "2.1.0",
+  "description": "AI Legal Assistant for Armenia with RAG",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "parser": "python3 ../parser/daily_parser.py"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "node-schedule": "^2.1.1",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
